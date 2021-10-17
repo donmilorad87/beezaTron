@@ -1,0 +1,65 @@
+<?php
+
+global $_MODULE;
+$_MODULE = array();
+
+$_MODULE['<{blocksocial}prestashop>blocksocial_f5d5fbc8332317546cbeb037592e2902'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_094d3ac865853e0be9ba42e80f0f7ee7'] = 'Dozvoljava vam da dodate informacije o nalozima na društvenim mrežama o vašem brendu.';
+$_MODULE['<{blocksocial}prestashop>blocksocial_f4f70727dc34561dfde1a3c529b6205c'] = 'Podešavanja';
+$_MODULE['<{blocksocial}prestashop>blocksocial_76f8961bb8f4bb2b95c07650f30a7e7b'] = 'Facebook link';
+$_MODULE['<{blocksocial}prestashop>blocksocial_c162369096f0fe5784f05052ceee6b47'] = 'Vaša fan stranca na Facebook-u.';
+$_MODULE['<{blocksocial}prestashop>blocksocial_bcca29e10968edaf6e0154d2339ad556'] = 'Link Twitter-a';
+$_MODULE['<{blocksocial}prestashop>blocksocial_6aadf667dfc3538abc2708ba76861bba'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_1a530e4877d8d41f810d9d05f065722d'] = 'RSS link';
+$_MODULE['<{blocksocial}prestashop>blocksocial_672f301ddc5372b2477ed3c1d9322949'] = 'RSS podaci po vašem izboru (vaš blog, vaša radnja, itd.).';
+$_MODULE['<{blocksocial}prestashop>blocksocial_ad7198d676478ac70c3243c1d3446331'] = 'YouTube link';
+$_MODULE['<{blocksocial}prestashop>blocksocial_5817a34292f074f9f596de6cb3607540'] = 'Vaš zvanični YouTube nalog.';
+$_MODULE['<{blocksocial}prestashop>blocksocial_76abe3a162f22f63fae44d60fbe8f11b'] = 'Pinterest link:';
+$_MODULE['<{blocksocial}prestashop>blocksocial_e158a81859319b5e442bc490b0e81af3'] = 'Vaš zvanični Pinterest nalog.';
+$_MODULE['<{blocksocial}prestashop>blocksocial_815f12ace0a25af8c12e036810002683'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_cba991994fe165dfcf4f5bd256bbe119'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_130bab903955b2f6047a0db82f460386'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_d55a27c3408d38f3137182c89b69a7a7'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_75989269fa0374171bfc5d3ae58c54aa'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_9350b487dd7bad6509ddceb16939983a'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_0c7e1cb286c4286bd2c0b0329a1f8c02'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_419525c6c4f2bb2639719150dbaaca0a'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_05d61548dd336e1755705f3614caddb8'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_fa8b8d1717ee5d021a6e7070daa49fe1'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_01130140f6bc6974e27439969f3e081b'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_68c3f35c989a63b7e65484124719ebd0'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_c7079de08c9204950ffd4124d4d692a0'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_c41286b988e2bed9b06887f6e8870af9'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_c96524c132d2170afab38d692ad1ece0'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_d55b0dab22aae88bc427405421bc2ca2'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_779f898cefc97e0e0a45112d64610ddb'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_e5232abf89cbeac15ab9bb472edbe1bd'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_c1805df9d05dd182ce49432149246e18'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_00868c2067f652f0d8f5e1395635db0a'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_d03c078d0956f1a5743db01b4040e5cb'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_9c12d6aa52068b333ddf7c55c304e542'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_c9cc8cce247e49bae79f15173ce97354'] = 'Sačuvaj';
+$_MODULE['<{blocksocial}prestashop>blocksocial_d918f99442796e88b6fe5ad32c217f76'] = 'Pratite nas';
+$_MODULE['<{blocksocial}prestashop>blocksocial_d85544fce402c7a2a96a48078edaf203'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_2491bc9c7d8731e1ae33124093bc7026'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_bf1981220040a8ac147698c85d55334f'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_8dd1bae8da2e2408210d0656fbe6b7d1'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_86709a608bd914b28221164e6680ebf7'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_15db599e0119be476d71bfc1fda72217'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_55f015a0c5605702f913536afe70cfb0'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_5d44a032652974c3e53644945a95b126'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_44e2308cdc51a0a1a5350ba3937e0b5e'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_dcec9b13c1de515016a3bc0f92cfa345'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_6406d7a904e5422881e873c5ddfca184'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_0dfec3de88c4e6eead14e739f55bfb26'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_228140c155f5524f8a17323331505414'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_b632c55a33530d1433e29ffc09ba1151'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_f65fd2606e81c3b34afac2958980c017'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_87f8a6ab85c9ced3702b4ea641ad4bb5'] = 'Srednji';
+$_MODULE['<{blocksocial}prestashop>blocksocial_970cfba66b8380fb97b742e4571356c6'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_dd6408c912ed065ba2644b247120dfe1'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_fde31686817fe5029025586d51b35861'] = '';
+$_MODULE['<{blocksocial}prestashop>blocksocial_b3b3a6ac74ecbd56bcdbefa4799fb9df'] = '';
+
+
+return $_MODULE;

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module>
+  <name><![CDATA[homefeatured]]></name>
+  <displayName><![CDATA[Block Featured Products]]></displayName>
+  <version><![CDATA[2.2.0]]></version>
+  <description><![CDATA[Prikazuje istaknute proizvode u centralnoj koloni tvoje naslovne strane.]]></description>
+  <author><![CDATA[thirty bees]]></author>
+  <author_uri/>
+  <tab><![CDATA[front_office_features]]></tab>
+  <confirmUninstall/>
+  <is_configurable>1</is_configurable>
+  <need_instance>0</need_instance>
+  <limited_countries/>
+</module>
